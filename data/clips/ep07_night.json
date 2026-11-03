@@ -1,0 +1,17 @@
+{
+  "episode": "ep07_night",
+  "no": 7,
+  "title": "為什麼森林｜第 7 集",
+  "question": "為什麼晚上天會變黑？",
+  "emoji": "🌍",
+  "narration": "reels_s1",
+  "hook": "為什麼晚上天會變黑",
+  "outro": "完整的睡前故事",
+  "ranges": [
+    ["咕咕爺爺，咕咕爺爺，太陽去哪裡了", "這顆大球，一直慢慢地轉圈圈"],
+    ["我們這一邊轉到面向太陽", "我們這一邊轉到背對太陽"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}
