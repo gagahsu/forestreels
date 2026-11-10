@@ -1,0 +1,19 @@
+{
+  "episode": "ep06_seed_en",
+  "no": 6,
+  "lang": "en",
+  "title": "Why Forest｜Episode 6",
+  "question": "Why do seeds grow?",
+  "emoji": "🌱",
+  "narration": "reels_s1_en",
+  "hook": "Why do seeds grow",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why do seeds grow"],
+    ["Inside every seed"],
+    ["First, the baby plant grows a little root", "At first, the little sprout eats the snack"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}
