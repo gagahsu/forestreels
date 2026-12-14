@@ -1,0 +1,20 @@
+{
+  "episode": "ep05_fireflies_en",
+  "no": 5,
+  "lang": "en",
+  "title": "Why Forest｜Episode 5",
+  "question": "Why do fireflies glow?",
+  "emoji": "✨",
+  "narration": "reels_s1_en",
+  "hook": "Why do fireflies glow",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why do fireflies glow"],
+    ["At the very end of a firefly's tummy", "A firefly's light is a cool light"],
+    ["Then why do they blink", "Because fireflies talk with their light"],
+    ["Fireflies love dark nights"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

@@ -1,0 +1,18 @@
+{
+  "episode": "ep07_night_en",
+  "no": 7,
+  "lang": "en",
+  "title": "Why Forest｜Episode 7",
+  "question": "Why does the sky get dark at night?",
+  "emoji": "🌍",
+  "narration": "reels_s1_en",
+  "hook": "Why does the sky get dark at night",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, where did the sun go", "This big ball is always turning"],
+    ["When our side turns to face the sun", "When our side turns away from the sun"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

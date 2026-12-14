@@ -1,0 +1,29 @@
+{
+  "episode": "ep11_rain_en",
+  "no": 11,
+  "lang": "en",
+  "title": "Why Forest｜Episode 11",
+  "question": "Why does rain make sounds?",
+  "emoji": "🌧️",
+  "narration": "reels_s1_en",
+  "hook": "Why does rain make sounds",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    [
+      "Grandpa Gugu, Grandpa Gugu, why does rain make sounds"
+    ],
+    [
+      "It only makes a sound when it lands on something"
+    ],
+    [
+      "When a raindrop lands on a leaf, the leaf gently shakes"
+    ],
+    [
+      "Then, what about the little puddle",
+      "Oh, so the rain sings together with the leaves"
+    ]
+  ],
+  "maxGap": 0.6,
+  "bed": "rain_light.wav",
+  "bedVolume": 0.15
+}

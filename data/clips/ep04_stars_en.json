@@ -1,0 +1,20 @@
+{
+  "episode": "ep04_stars_en",
+  "no": 4,
+  "lang": "en",
+  "title": "Why Forest｜Episode 4",
+  "question": "Why are there stars in the sky?",
+  "emoji": "⭐",
+  "narration": "reels_s1_en",
+  "hook": "Why are there stars in the sky",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why are there stars"],
+    ["Stars are really very, very big balls", "Because the stars are far, far, far away"],
+    ["Let me tell you a little secret"],
+    ["The other stars are still in the sky"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

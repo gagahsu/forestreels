@@ -1,0 +1,29 @@
+{
+  "episode": "ep09_sleep_en",
+  "no": 9,
+  "lang": "en",
+  "title": "Why Forest｜Episode 9",
+  "question": "Why do we need to sleep?",
+  "emoji": "💤",
+  "narration": "reels_s1_en",
+  "hook": "Why do we need to sleep",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    [
+      "Grandpa Gugu, Grandpa Gugu, why do we need to sleep"
+    ],
+    [
+      "When you sleep, your body can have a good rest",
+      "That's right. And there's more"
+    ],
+    [
+      "Your brain is busy, too"
+    ],
+    [
+      "Oh, I see. When we sleep, we are still doing something"
+    ]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

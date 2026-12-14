@@ -1,0 +1,27 @@
+{
+  "episode": "ep10_leaves_en",
+  "no": 10,
+  "lang": "en",
+  "title": "Why Forest｜Episode 10",
+  "question": "Why do leaves turn yellow in autumn?",
+  "emoji": "🍂",
+  "narration": "reels_s1_en",
+  "hook": "Why do leaves turn yellow in autumn",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    [
+      "Grandpa Gugu, Grandpa Gugu, why do leaves turn yellow in autumn"
+    ],
+    [
+      "Every leaf has lots of tiny green things inside",
+      "Here's a little secret"
+    ],
+    [
+      "Because in summer, there is so much green",
+      "Oh, so the yellow was hiding in the leaf the whole time"
+    ]
+  ],
+  "maxGap": 0.6,
+  "bed": "wind_gentle.wav",
+  "bedVolume": 0.15
+}

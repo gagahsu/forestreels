@@ -1,0 +1,21 @@
+{
+  "episode": "ep08_owl_en",
+  "no": 8,
+  "lang": "en",
+  "title": "Why Forest｜Episode 8",
+  "question": "Why are owls awake at night?",
+  "emoji": "🦉",
+  "narration": "reels_s1_en",
+  "hook": "Why are owls awake at night",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why are you awake"],
+    ["Many owls, like me, are awake at night"],
+    ["My ears are very good at listening", "I can even hear a tiny, tiny sound"],
+    ["Now, let's pretend to be little owls"],
+    ["Little owl, listen quietly"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}
