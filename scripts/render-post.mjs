@@ -1,6 +1,6 @@
 // 每週圖文貼文：輸出 out/posts/<貼文名>/01.png ~ NN.png（1080×1350）和 caption.txt
 // 用法：node scripts/render-post.mjs data/posts/<貼文名>.json
-// 著色畫另外輸出 A4 列印版 out/posts/<貼文名>/print/<集名>.pdf
+// 著色畫另外輸出 A4 列印版 out/posts/<貼文名>/print/<集名>.pdf；單字卡另外輸出 A4 學習單 print/vocab_epNN.pdf
 // 資料格式見 src/PostCards.tsx（coloring＝著色畫、vocab＝英文單字卡）。不呼叫任何 API。
 import { bundle } from '@remotion/bundler';
 import { renderStill, selectComposition } from '@remotion/renderer';
@@ -38,6 +38,17 @@ if (post.type === 'coloring') {
     const inputProps = { p };
     const composition = await selectComposition({ serveUrl, id: 'ColoringPrint', inputProps, browserExecutable });
     const output = path.join(outDir, 'print', `${path.parse(p.image).name}.pdf`);
+    await renderStill({ serveUrl, composition, inputProps, output, frame: 0, imageFormat: 'pdf', browserExecutable });
+    console.log('→', output);
+  }
+}
+// 單字卡另外輸出 A4 學習單 PDF（一集一個檔，print/vocab_ep01.pdf）
+if (post.type === 'vocab') {
+  fs.mkdirSync(path.join(outDir, 'print'), { recursive: true });
+  for (const e of post.episodes) {
+    const inputProps = { e };
+    const composition = await selectComposition({ serveUrl, id: 'VocabPrint', inputProps, browserExecutable });
+    const output = path.join(outDir, 'print', `vocab_ep${String(e.no).padStart(2, '0')}.pdf`);
     await renderStill({ serveUrl, composition, inputProps, output, frame: 0, imageFormat: 'pdf', browserExecutable });
     console.log('→', output);
   }
