@@ -83,7 +83,7 @@ const Header: React.FC<{ ep: StoryProps['episode']; lang?: Lang }> = ({ ep, lang
     <div style={{ position: 'absolute', top: 70, left: 60, color: T.cream, fontSize: 40, fontWeight: 900, letterSpacing: 2 }}>{textOf(lang).brand}｜{textOf(lang).ep(ep.no)}</div>
     {/* AI 標示固定顯示：只剪中段時聽不到 podcast 開場的 AI 揭露 */}
     <div style={{ position: 'absolute', top: 66, right: 50, background: T.cream, color: T.ink, fontSize: 28, fontWeight: 900, padding: '8px 18px', borderRadius: 12 }}>{textOf(lang).aiLabel}</div>
-    <div style={{ position: 'absolute', top: 160, left: 60, right: 60, color: T.yellow, fontSize: 58, fontWeight: 900, lineHeight: 1.3 }}>{ep.question}</div>
+    <div style={{ position: 'absolute', top: 160, left: 60, right: 60, color: T.yellow, fontSize: 58, fontWeight: 900, lineHeight: 1.3, textWrap: 'balance' } as React.CSSProperties}>{ep.question}</div>
   </AbsoluteFill>
 );
 
@@ -112,7 +112,7 @@ const HookCard: React.FC<{ ep: StoryProps['episode']; lang?: Lang }> = ({ ep, la
   return (
     <AbsoluteFill style={{ fontFamily: T.font, textAlign: 'center', alignItems: 'center' }}>
       <div style={{ position: 'absolute', top: 66, right: 50, background: T.cream, color: T.ink, fontSize: 28, fontWeight: 900, padding: '8px 18px', borderRadius: 12 }}>{textOf(lang).aiLabel}</div>
-      <div style={{ margin: '620px 60px 0', color: T.yellow, fontSize: 84, fontWeight: 900, lineHeight: 1.3, opacity: tw(f, 4, 16), transform: `scale(${tw(f, 4, 18, 'back.out(1.6)', 0.85, 1)})` }}>{ep.question}</div>
+      <div style={{ margin: '620px 60px 0', color: T.yellow, fontSize: 84, fontWeight: 900, lineHeight: 1.3, textWrap: 'balance', opacity: tw(f, 4, 16), transform: `scale(${tw(f, 4, 18, 'back.out(1.6)', 0.85, 1)})` } as React.CSSProperties}>{ep.question}</div>
     </AbsoluteFill>
   );
 };
