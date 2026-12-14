@@ -1,0 +1,20 @@
+{
+  "episode": "ep13_hug_en",
+  "no": 13,
+  "lang": "en",
+  "title": "Why Forest｜Episode 13",
+  "question": "Why do hugs make us feel safe?",
+  "emoji": "🤗",
+  "narration": "reels_s1_en",
+  "hook": "Why do hugs make us feel safe",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why do hugs make us feel safe"],
+    ["When someone hugs you, warm arms gently wrap around you", "Your tight shoulders slowly relax"],
+    ["But what if Mom is not there", "Here is a little secret"],
+    ["Gently cross your arms, and hold your shoulders"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

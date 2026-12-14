@@ -1,0 +1,19 @@
+{
+  "episode": "ep03_yawn_en",
+  "no": 3,
+  "lang": "en",
+  "title": "Why Forest｜Episode 3",
+  "question": "Why do we yawn?",
+  "emoji": "🥱",
+  "narration": "reels_s1_en",
+  "hook": "Why do we yawn",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why do we yawn", "What a good question"],
+    ["Take a long, deep breath in"],
+    ["Then why did I want to yawn", "jump to you most easily"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}

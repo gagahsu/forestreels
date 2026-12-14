@@ -1,0 +1,21 @@
+{
+  "episode": "ep12_purr_en",
+  "no": 12,
+  "lang": "en",
+  "title": "Why Forest｜Episode 12",
+  "question": "Why do cats purr?",
+  "emoji": "🐱",
+  "narration": "reels_s1_en",
+  "hook": "Why do cats purr",
+  "outro": "Find the full bedtime story",
+  "ranges": [
+    ["Grandpa Gugu, Grandpa Gugu, why do cats purr"],
+    ["A cat's purr comes from its throat", "So a cat can purr and purr, without stopping"],
+    ["Then, why was the little cat under the roof purring", "When cats feel cozy and safe, they often purr"],
+    ["Now, let's all purr softly, like a cat"],
+    ["When you breathe out, softly hum a long, low sound"]
+  ],
+  "maxGap": 0.6,
+  "bed": "night_crickets.wav",
+  "bedVolume": 0.15
+}
